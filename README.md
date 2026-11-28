@@ -75,7 +75,7 @@ Response to the first request (abridged; real outputs for every sample are in [s
   "explanation": "Relevance score 37/100 indicates low overlap with the job description: 4 of 9 required skills found (missing: ...); text similarity to the JD is 18/100. This reflects relevance of the text, not hiring probability.",
   "components": {"skill_coverage_score": 44, "tfidf_similarity_score": 18},
   "evidence": {"Python": "- Developed web applications in Python with Flask for policy management."},
-  "warnings": ["Listed without supporting experience ..."],
+  "warnings": [],
   "disclaimer": "This score measures how closely the resume text matches the job description. It is NOT a hiring probability ..."
 }
 ```
