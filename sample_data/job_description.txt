@@ -1,0 +1,22 @@
+Job Title: Python Backend Developer (Fictional Company: Northwind Labs)
+
+About the role
+We are looking for a Python Backend Developer to design, build and maintain REST APIs
+that power our internal logistics platform. You will work with a small team of engineers,
+write clean, tested code, and own services from design through deployment.
+
+Responsibilities
+- Build and maintain REST APIs in Python using FastAPI.
+- Design relational schemas and write efficient SQL queries on PostgreSQL.
+- Package and ship services using Docker.
+- Write automated tests with pytest and review teammates' pull requests in Git.
+- Deploy and monitor services on AWS.
+
+Requirements
+- 3+ years of professional Python development.
+- Hands-on experience with FastAPI (or a similar framework) and RESTful API design.
+- Solid SQL and PostgreSQL knowledge.
+- Comfortable with Docker, Git and pytest.
+- Working knowledge of AWS.
+
+Nice to have: CI/CD pipelines, Celery, Redis.

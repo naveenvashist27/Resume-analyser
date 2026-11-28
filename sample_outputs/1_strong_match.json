@@ -1,0 +1,33 @@
+{
+  "similarity_score": 79,
+  "matched_skills": [
+    "Python",
+    "FastAPI",
+    "REST API",
+    "SQL",
+    "PostgreSQL",
+    "Docker",
+    "Git",
+    "pytest",
+    "AWS"
+  ],
+  "missing_skills": [],
+  "explanation": "Relevance score 79/100 indicates strong overlap with the job description: 9 of 9 required skills found; text similarity to the JD is 29/100. This reflects relevance of the text, not hiring probability.",
+  "components": {
+    "skill_coverage_score": 100,
+    "tfidf_similarity_score": 29
+  },
+  "evidence": {
+    "Python": "Backend engineer focused on Python services and data-heavy APIs.",
+    "FastAPI": "- Designed and shipped 12 REST APIs with FastAPI serving 2M requests per day.",
+    "REST API": "- Designed and shipped 12 REST APIs with FastAPI serving 2M requests per day.",
+    "SQL": "- Modelled schemas and tuned slow SQL queries on PostgreSQL, cutting p95 latency by 40%.",
+    "PostgreSQL": "- Modelled schemas and tuned slow SQL queries on PostgreSQL, cutting p95 latency by 40%.",
+    "Docker": "- Containerised all services with Docker and deployed them to AWS (ECS and RDS).",
+    "Git": "- Led code reviews and branching strategy in Git.",
+    "pytest": "- Wrote unit and integration tests with pytest, reaching 90% coverage.",
+    "AWS": "- Containerised all services with Docker and deployed them to AWS (ECS and RDS)."
+  },
+  "warnings": [],
+  "disclaimer": "This score measures how closely the resume text matches the job description. It is NOT a hiring probability or a prediction of job performance, and must not be the sole basis for advancing or rejecting a candidate. A recruiter makes the final decision."
+}

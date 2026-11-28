@@ -1,0 +1,9 @@
+{
+  "errors": [
+    {
+      "field": "resume_text",
+      "code": "empty",
+      "message": "Resume text is empty. Provide the resume text as text."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "similarity_score": 30,
+  "matched_skills": [
+    "Python",
+    "FastAPI",
+    "REST API",
+    "SQL",
+    "PostgreSQL",
+    "Docker",
+    "Git",
+    "pytest",
+    "AWS"
+  ],
+  "missing_skills": [],
+  "explanation": "Relevance score 30/100 indicates low overlap with the job description: 9 of 9 required skills found; text similarity to the JD is 35/100. Most skills appear only in keyword lists without supporting experience, so the score is capped at 30; review the resume manually. This reflects relevance of the text, not hiring probability.",
+  "components": {
+    "skill_coverage_score": 40,
+    "tfidf_similarity_score": 35
+  },
+  "evidence": {
+    "Python": "Skills: Python, FastAPI, Django, Flask, REST API, SQL, PostgreSQL, Docker, Git, pytest, AWS, Kubernetes, Redis, Celery, CI/CD  [keyword list only]",
+    "FastAPI": "Skills: Python, FastAPI, Django, Flask, REST API, SQL, PostgreSQL, Docker, Git, pytest, AWS, Kubernetes, Redis, Celery, CI/CD  [keyword list only]",
+    "REST API": "Skills: Python, FastAPI, Django, Flask, REST API, SQL, PostgreSQL, Docker, Git, pytest, AWS, Kubernetes, Redis, Celery, CI/CD  [keyword list only]",
+    "SQL": "Skills: Python, FastAPI, Django, Flask, REST API, SQL, PostgreSQL, Docker, Git, pytest, AWS, Kubernetes, Redis, Celery, CI/CD  [keyword list only]",
+    "PostgreSQL": "Skills: Python, FastAPI, Django, Flask, REST API, SQL, PostgreSQL, Docker, Git, pytest, AWS, Kubernetes, Redis, Celery, CI/CD  [keyword list only]",
+    "Docker": "Skills: Python, FastAPI, Django, Flask, REST API, SQL, PostgreSQL, Docker, Git, pytest, AWS, Kubernetes, Redis, Celery, CI/CD  [keyword list only]",
+    "Git": "Skills: Python, FastAPI, Django, Flask, REST API, SQL, PostgreSQL, Docker, Git, pytest, AWS, Kubernetes, Redis, Celery, CI/CD  [keyword list only]",
+    "pytest": "Skills: Python, FastAPI, Django, Flask, REST API, SQL, PostgreSQL, Docker, Git, pytest, AWS, Kubernetes, Redis, Celery, CI/CD  [keyword list only]",
+    "AWS": "Skills: Python, FastAPI, Django, Flask, REST API, SQL, PostgreSQL, Docker, Git, pytest, AWS, Kubernetes, Redis, Celery, CI/CD  [keyword list only]"
+  },
+  "warnings": [
+    "Listed without supporting experience (partial credit): Python, FastAPI, REST API, SQL, PostgreSQL, Docker, Git, pytest, AWS",
+    "Unusually repeated keywords: Python",
+    "Possible keyword stuffing: most matched skills appear only in lists."
+  ],
+  "disclaimer": "This score measures how closely the resume text matches the job description. It is NOT a hiring probability or a prediction of job performance, and must not be the sole basis for advancing or rejecting a candidate. A recruiter makes the final decision."
+}

@@ -1,0 +1,16 @@
+Candidate B (fictional)
+Software Developer, 3 years of experience
+
+Experience
+Software Developer, Demo Insurance Services (2022 - present)
+- Developed web applications in Python with Flask for policy management.
+- Exposed RESTful APIs consumed by a React front end.
+- Wrote SQL queries against a MySQL database for monthly reports.
+- Used Git and GitHub for version control and pull requests.
+- Tested modules with unittest.
+
+Intern, Placeholder Systems (2021)
+- Automated spreadsheet clean-up scripts in Python.
+
+Education
+B.Tech. Information Technology, Sample Institute

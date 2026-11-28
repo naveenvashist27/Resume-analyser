@@ -1,0 +1,15 @@
+{
+  "job_description": "Job Title: Python Backend Developer (Fictional Company: Northwind Labs)\n\nAbout the role\nWe are looking for a Python Backend Developer to design, build and maintain REST APIs\nthat power our internal logistics platform. You will work with a small team of engineers,\nwrite clean, tested code, and own services from design through deployment.\n\nResponsibilities\n- Build and maintain REST APIs in Python using FastAPI.\n- Design relational schemas and write efficient SQL queries on PostgreSQL.\n- Package and ship services using Docker.\n- Write automated tests with pytest and review teammates' pull requests in Git.\n- Deploy and monitor services on AWS.\n\nRequirements\n- 3+ years of professional Python development.\n- Hands-on experience with FastAPI (or a similar framework) and RESTful API design.\n- Solid SQL and PostgreSQL knowledge.\n- Comfortable with Docker, Git and pytest.\n- Working knowledge of AWS.\n\nNice to have: CI/CD pipelines, Celery, Redis.\n",
+  "resume_text": "Candidate B (fictional)\nSoftware Developer, 3 years of experience\n\nExperience\nSoftware Developer, Demo Insurance Services (2022 - present)\n- Developed web applications in Python with Flask for policy management.\n- Exposed RESTful APIs consumed by a React front end.\n- Wrote SQL queries against a MySQL database for monthly reports.\n- Used Git and GitHub for version control and pull requests.\n- Tested modules with unittest.\n\nIntern, Placeholder Systems (2021)\n- Automated spreadsheet clean-up scripts in Python.\n\nEducation\nB.Tech. Information Technology, Sample Institute\n",
+  "required_skills": [
+    "Python",
+    "FastAPI",
+    "REST API",
+    "SQL",
+    "PostgreSQL",
+    "Docker",
+    "Git",
+    "pytest",
+    "AWS"
+  ]
+}

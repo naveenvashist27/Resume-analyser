@@ -1,0 +1,20 @@
+Candidate A (fictional)
+Backend Engineer, 6 years of experience
+
+Summary
+Backend engineer focused on Python services and data-heavy APIs.
+
+Experience
+Senior Backend Developer, Example Freight Co. (2021 - present)
+- Designed and shipped 12 REST APIs with FastAPI serving 2M requests per day.
+- Modelled schemas and tuned slow SQL queries on PostgreSQL, cutting p95 latency by 40%.
+- Containerised all services with Docker and deployed them to AWS (ECS and RDS).
+- Wrote unit and integration tests with pytest, reaching 90% coverage.
+- Led code reviews and branching strategy in Git.
+
+Backend Developer, Sample Retail Tech (2018 - 2021)
+- Built internal Python tools and Flask services for inventory reporting.
+- Maintained PostgreSQL databases and nightly ETL jobs.
+
+Education
+B.Sc. Computer Science, Example University

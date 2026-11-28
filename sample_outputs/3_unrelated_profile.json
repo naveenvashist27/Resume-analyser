@@ -1,0 +1,23 @@
+{
+  "similarity_score": 1,
+  "matched_skills": [],
+  "missing_skills": [
+    "Python",
+    "FastAPI",
+    "REST API",
+    "SQL",
+    "PostgreSQL",
+    "Docker",
+    "Git",
+    "pytest",
+    "AWS"
+  ],
+  "explanation": "Relevance score 1/100 indicates low overlap with the job description: 0 of 9 required skills found (missing: Python, FastAPI, REST API, SQL, PostgreSQL, Docker, Git, pytest, AWS); text similarity to the JD is 3/100. This reflects relevance of the text, not hiring probability.",
+  "components": {
+    "skill_coverage_score": 0,
+    "tfidf_similarity_score": 3
+  },
+  "evidence": {},
+  "warnings": [],
+  "disclaimer": "This score measures how closely the resume text matches the job description. It is NOT a hiring probability or a prediction of job performance, and must not be the sole basis for advancing or rejecting a candidate. A recruiter makes the final decision."
+}

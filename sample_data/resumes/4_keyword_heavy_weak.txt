@@ -1,0 +1,12 @@
+Candidate D (fictional)
+Aspiring Developer
+
+Skills: Python, FastAPI, Django, Flask, REST API, SQL, PostgreSQL, Docker, Git, pytest, AWS, Kubernetes, Redis, Celery, CI/CD
+Keywords: Python, Python, Python, Python, FastAPI, Docker, AWS, SQL, PostgreSQL, pytest, Git, REST API, Python
+Technologies: Python | FastAPI | Docker | AWS | SQL | PostgreSQL | pytest | Git | REST API | Python
+
+Experience
+Fresher, no professional experience yet. Completed an online course.
+
+Education
+Certificate in Programming, Example Online Academy
