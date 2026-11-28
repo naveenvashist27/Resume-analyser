@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from fastapi import FastAPI, Request
 from fastapi.exceptions import RequestValidationError
-from fastapi.responses import JSONResponse
+from fastapi.responses import JSONResponse, RedirectResponse
 from pydantic import BaseModel, Field
 
 from .matcher import analyze
@@ -66,6 +66,11 @@ async def _schema_error(_: Request, exc: RequestValidationError):
 @app.post("/match", response_model=MatchResponse, responses={422: {"description": "Invalid input"}})
 def match(req: MatchRequest) -> dict:
     return analyze(req.job_description, req.resume_text, req.required_skills)
+
+
+@app.get("/", include_in_schema=False)
+def root() -> RedirectResponse:
+    return RedirectResponse(url="/docs")
 
 
 @app.get("/health")
