@@ -142,7 +142,13 @@ better, at the cost of a model download and less transparency. Details in [APPRO
 
 ## Time spent
 
-Approximately **[FILL IN: X hours]** (planning, implementation, tests, documentation).
+Approximately **30-40 minutes** (planning, implementation, tests, documentation).
+
+## AI disclosure
+
+This project was built with the help of **Claude** (Anthropic's AI assistant, via Claude Code). Claude
+assisted with the code, tests, sample data and documentation. I reviewed the output, ran the tests and
+evaluation script myself, and can explain the code and design choices.
 
 ## Project layout
 
