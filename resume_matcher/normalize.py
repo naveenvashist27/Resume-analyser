@@ -5,6 +5,7 @@ InputValidationError with a list of {field, code, message} dicts.
 """
 from __future__ import annotations
 
+import json
 import re
 import unicodedata
 from typing import Any
@@ -91,3 +92,25 @@ def validate_inputs(job_description: Any, resume_text: Any, required_skills: Any
     if errors:
         raise InputValidationError(errors)
     return jd, cv, skills
+
+
+def validate_job(job_description: Any, required_skills: Any) -> tuple[str, list[str]]:
+    """Validate only the JD and skills (used when ranking many resumes against one job)."""
+    jd, e1 = _check_text(job_description, "job_description", "Job description")
+    skills, e2 = _check_skills(required_skills)
+    errors = ([e1] if e1 else []) + e2
+    if errors:
+        raise InputValidationError(errors)
+    return jd, skills
+
+
+def parse_skill_list(raw: str) -> list:
+    """Parse skills typed into a form: a JSON array ('["Python", "SQL"]') or a comma/newline list."""
+    raw = raw.strip()
+    if raw.startswith("["):
+        try:
+            return json.loads(raw)
+        except json.JSONDecodeError:
+            raise InputValidationError([_err("required_skills", "invalid_json",
+                                             "required_skills looks like JSON but could not be parsed.")]) from None
+    return [s for s in re.split(r"[,\n]", raw) if s.strip()]

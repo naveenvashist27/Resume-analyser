@@ -11,7 +11,7 @@ from typing import Any
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 
-from .normalize import validate_inputs
+from .normalize import InputValidationError, validate_inputs, validate_job
 
 DISCLAIMER = (
     "This score measures how closely the resume text matches the job description. It is NOT a "
@@ -172,3 +172,25 @@ def analyze(job_description: Any, resume_text: Any, required_skills: Any) -> dic
         "warnings": warnings,
         "disclaimer": DISCLAIMER,
     }
+
+
+def rank(job_description: Any, resumes: list[tuple[str, Any]], required_skills: Any) -> dict:
+    """Score several resumes against one JD and order them best-first.
+
+    `resumes` is a list of (name, text) pairs. Invalid JD/skills raise InputValidationError for the
+    whole batch; an individual unusable resume is reported under "rejected" instead of failing the rest.
+    Ties are broken by skill coverage, then by input order.
+    """
+    validate_job(job_description, required_skills)
+    ranked, rejected = [], []
+    for name, text in resumes:
+        try:
+            result = analyze(job_description, text, required_skills)
+        except InputValidationError as e:
+            rejected.append({"name": name, "errors": e.errors})
+            continue
+        ranked.append({"name": name, **result})
+    ranked.sort(key=lambda r: (-r["similarity_score"], -r["components"]["skill_coverage_score"]))
+    for i, r in enumerate(ranked, 1):
+        r["rank"] = i
+    return {"ranked": ranked, "rejected": rejected, "disclaimer": DISCLAIMER}
