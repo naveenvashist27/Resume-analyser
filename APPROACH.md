@@ -43,8 +43,9 @@ Embeddings are the natural upgrade if paraphrase handling matters more than audi
 5. **Skill-negation and context are ignored**: "no experience with Docker" still matches Docker.
 6. **Alias table is small** and English-only. Unknown skills match only on their own spelling and
    generated separator variants.
-7. **Plain text only**: PDF/DOCX parsing and OCR are out of scope. Layout-dependent resumes (tables,
-   columns) may yield poor text.
+7. **Text-layer extraction only**: PDF (pypdf) and DOCX (python-docx, including tables) text is
+   extracted, but there is no OCR, so scanned PDFs are rejected. Multi-column or heavily designed
+   layouts may extract in a jumbled order, which can split keyword lists across lines.
 
 ## Evaluation status
 Only 4 hand-written fictional resumes plus one empty input have been run (`evaluate_samples.py`). That
