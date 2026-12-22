@@ -121,18 +121,18 @@ def _explain(score, matched, missing, skills, list_only, sim_score, stuffing) ->
 def analyze(job_description: Any, resume_text: Any, required_skills: Any) -> dict:
     """Validate + normalise inputs, then score. Raises InputValidationError on bad input."""
     jd, resume, skills = validate_inputs(job_description, resume_text, required_skills)
-    lines = [l for l in resume.splitlines() if l]
+    lines = [ln for ln in resume.splitlines() if ln]
 
     matched, missing, evidence, list_only, credit = [], [], {}, [], 0.0
     repeated = []
     for skill in skills:
         pat = _pattern(skill)
-        hits = [(l, _is_list_line(l)) for l in lines if pat.search(l)]
+        hits = [(ln, _is_list_line(ln)) for ln in lines if pat.search(ln)]
         if not hits:
             missing.append(skill)
             continue
         matched.append(skill)
-        context = [l for l, is_list in hits if not is_list]
+        context = [ln for ln, is_list in hits if not is_list]
         if context:
             credit += CREDIT_CONTEXT
             evidence[skill] = _snippet(context[0])

@@ -29,7 +29,9 @@ class Components(BaseModel):
 
 
 class MatchResponse(BaseModel):
-    similarity_score: int = Field(..., ge=0, le=100, description="Relevance of resume to JD, 0-100. Not a hiring probability.")
+    similarity_score: int = Field(
+        ..., ge=0, le=100, description="Relevance of resume to JD, 0-100. Not a hiring probability."
+    )
     matched_skills: list[str]
     missing_skills: list[str]
     explanation: str
@@ -57,7 +59,8 @@ async def _schema_error(_: Request, exc: RequestValidationError):
         if e["type"] == "missing":
             out.append({"field": field, "code": "missing", "message": f"{field} is required."})
         elif e["type"] in ("json_invalid", "model_attributes_type"):
-            out.append({"field": "body", "code": "invalid_json", "message": "Request body must be a valid JSON object."})
+            out.append({"field": "body", "code": "invalid_json",
+                        "message": "Request body must be a valid JSON object."})
         else:
             out.append({"field": field, "code": "invalid_type", "message": f"{field}: {e['msg']}."})
     return _errors(out)
