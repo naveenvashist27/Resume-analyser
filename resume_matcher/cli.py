@@ -3,6 +3,7 @@
   python -m resume_matcher.cli --samples
   python -m resume_matcher.cli --jd jd.txt --resume cv.txt --skills "Python,SQL,Docker"
   python -m resume_matcher.cli --jd jd.txt --resume cv.txt --skills skills.json
+  python -m resume_matcher.cli --jd jd.docx --resume cv.pdf --skills "Python,SQL"
 """
 from __future__ import annotations
 
@@ -13,12 +14,14 @@ from pathlib import Path
 
 from .matcher import analyze
 from .normalize import InputValidationError
+from .parsing import FileParseError, extract_text
 
 SAMPLE_DIR = Path(__file__).resolve().parent.parent / "sample_data"
 
 
 def _read(path: str) -> str:
-    return Path(path).read_text(encoding="utf-8") if path else ""
+    """Plain text from a .txt, .pdf or .docx file ("" when no path is given)."""
+    return extract_text(Path(path).name, Path(path).read_bytes()) if path else ""
 
 
 def _skills(arg: str) -> list[str]:
@@ -57,6 +60,9 @@ def main() -> None:
         print(json.dumps(analyze(_read(a.jd), _read(a.resume), _skills(a.skills)), indent=2))
     except InputValidationError as e:
         print(json.dumps({"errors": e.errors}, indent=2))
+        sys.exit(2)
+    except FileParseError as e:
+        print(json.dumps({"errors": [e.error]}, indent=2))
         sys.exit(2)
 
 
