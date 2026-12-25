@@ -12,6 +12,13 @@ It runs fully offline with no model downloads, gives the same answer every time,
 traces back to words in the documents. The score measures text relevance: it is decision support for
 a human reviewer, **not** a hiring probability.
 
+## The problem
+
+Recruiters often skim dozens of resumes for one role, and keyword filters in hiring tools reject people
+without saying why. This tool ranks resumes against a job description and shows its working: which
+required skills each resume covers, the line that proves each one, and what is missing. A reviewer can
+check every score instead of trusting a black box.
+
 ## Features
 
 - **Ranks many resumes at once** against one job, via API, CLI or web UI.
@@ -234,3 +241,11 @@ Dockerfile, pyproject.toml, requirements.txt, requirements-dev.txt, .github/work
 ```
 
 All sample data is fictional. No real candidate data is used.
+
+## Future improvements
+
+- **Semantic matching** with sentence embeddings, so related skills and paraphrases (Flask vs FastAPI) count.
+- **Negation handling**, so "no Docker experience" is not credited as Docker.
+- **Learned weights**, fitted on labelled shortlists instead of the current hand-chosen 70/30 split.
+- **A real evaluation set** with recruiter judgements, to measure precision, recall and agreement.
+- **OCR** for scanned PDFs, and layout-aware parsing for multi-column resumes.
